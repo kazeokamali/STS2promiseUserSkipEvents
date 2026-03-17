@@ -1,0 +1,18 @@
+{
+  "manifest_version": 1,
+  "mod_id": "promiseUserSkipEvents",
+  "id": "promiseUserSkipEvents",
+  "name": "Promise User Skip Events",
+  "author": "zed",
+  "description": "Adds a Skip option to event choices and lets players leave events immediately.",
+  "version": "v0.1.0",
+  "affects_gameplay": true,
+  "has_pck": true,
+  "has_dll": true,
+  "includes_pck": true,
+  "includes_dll": true,
+  "pck_file": "promiseUserSkipEvents.pck",
+  "dll_file": "promiseUserSkipEvents.dll",
+  "dependencies": [],
+  "pck_name": "promiseUserSkipEvents"
+}

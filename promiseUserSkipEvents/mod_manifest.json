@@ -1,0 +1,7 @@
+{
+  "pck_name": "promiseUserSkipEvents",
+  "name": "Promise User Skip Events",
+  "author": "zed",
+  "description": "Adds a Skip option to event choices and lets players leave events immediately.",
+  "version": "v0.1.0"
+}
